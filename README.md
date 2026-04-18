@@ -1,9 +1,9 @@
-# NAKWON-LAST-PARADISE-RU-RUS
-NAKWON: LAST PARADISE RU RUS
+# NAKWON-LAST-PARADISE-RU-Discord-Дискорд RUS
+NAKWON: LAST PARADISE RU Discord Дискорд Ру RUS
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9580ec92-3c23-466f-884f-1ab2d652548e" />
 
 # 🟤 ВСЕМ ФАНАТАМ ЗОМБИАПОКАЛИПСИСА! 
-**Мы создаем новый универсальный сервер, по играм в жанре зомби апокалипсиса. **
+Мы создаем новый универсальный сервер, по играм в жанре зомби апокалипсиса.
 На сервере создана адаптация на **20** ролей по самым актуальным зомби играм, что бы 
 можно было легко и удобно найти в них себе тимметов. 
 [Сервер Virus-Zombie](https://discord.gg/WHQh9e8Yew) 
